@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.dmi.or.ke/sitemap.xml
+
+# Disallow admin/private routes (none currently)
+# Disallow: /admin/
